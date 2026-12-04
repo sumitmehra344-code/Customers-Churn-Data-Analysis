@@ -109,8 +109,7 @@ plt.tight_layout()
 plt.show()
 
 
-!wget -q -nc https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
-!chmod +x cloudflared-linux-amd64
+
 
 # Commented out IPython magic to ensure Python compatibility.
 # %%writefile app.py
