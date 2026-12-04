@@ -108,7 +108,7 @@ for j in range(len(cols), len(axes)):
 plt.tight_layout()
 plt.show()
 
-!pip install -q streamlit
+install -q streamlit
 !wget -q -nc https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
 !chmod +x cloudflared-linux-amd64
 
